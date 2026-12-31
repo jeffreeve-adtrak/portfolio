@@ -1,0 +1,52 @@
+Jeffreeve boiler plate v1
+
+Node is installed in the theme directory
+
+Load node modules using package.json via npm install
+
+Development dependences are listed separately as only needed in the build process. 
+
+Webpack configurations is where we define start and end points for our files. Index.js lists all of the components that are being used with CSS and JS files present. The destination directory for our outputs is ‘dist’. Two example components are provided.
+
+Three configurations
+
+Dev (webpack.dev.config.js)
+CSS output is inline
+Note* with vendor prefixes, Flex is no longer generated as it has full support (mostly).
+
+Watch
+CSS and JS is injected on the fly
+Couldn’t get webpack-dev-server to work with index.php but Browsersync works just as well.
+
+Production (webpack.production.config.js)
+Index.js and styles.css are only files of these types, compiled and minified (Terser plugin). JS is transpiled via Babel and CSS prefix’s are applied here. Note* we have to use PostCSS in order for vendor prefixes to be added to the SASS conversion to CSS.
+
+Loaders – JS libraries that help you import images CSS, SCSS, HBS etc etc into your JS files.
+
+Could haves
+-	Image loaders
+-	SVG (XML)
+-	Image compression
+-	Further Babel plugins for ES6+ features.
+-	Font loaders
+-	Font awesome
+
+Should haves 
+-	Browser caching- append a new undefined hash value to each regeneration of JS and CSS files. Converting HTML files and moving to ‘dist’
+-	Handlebars
+-	Code splitting – (chunks) (can make various scripts available by page by setting up in configs, in HTML or in)
+-	Optimization – share JS/common dependencies between components. Production – optimization – split chunks
+-	ESlint – error identification
+
+
+Production modules
+
+jQuery – added via npm, imported via index.js, require webpack plugin into config and create new object using ‘providePlugin’ property with parameters for mapping ‘$’ and ‘jQuery’ to jQuery. 
+
+Bootstrap – depends on jQuery and Popper.js but we’re only using Bootstraps CSS.
+
+
+Webpack notes / peculiarities
+- due to sass compilation time we have to use @import varibales for each sass partial
+- had to use url-loader rather than file-loader to import font files
+- background images can also be loaded into styles sheets using url-loader

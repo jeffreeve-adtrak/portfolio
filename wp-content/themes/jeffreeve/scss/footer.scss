@@ -1,0 +1,28 @@
+@import 'imports/variables';
+@import 'imports/mixins';
+
+//##########################################################################
+// Footer
+//##########################################################################
+
+.footer{
+    background-color: $blue;
+
+    &__col{
+
+    }
+
+    &__link{
+        color: #e0f7fb;
+    }
+
+    &__list li{
+        margin-bottom: 1rem;
+    }
+
+    h1{
+        font-size: 15px;
+        font-weight: 100;
+        line-height: 22.5px;;
+    }
+}

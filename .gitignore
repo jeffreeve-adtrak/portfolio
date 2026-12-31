@@ -1,0 +1,28 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+wp-config.php
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# WordPress runtime / generated
+wp-content/wflogs/
+wp-content/upgrade/
+wp-content/upgrade-temp-backup/
+wp-content/updraft/
+wp-content/cache/
+wp-content/backup-db/
+wp-content/backups/
+wp-content/imunify-security/
+wp-content/debug.log
+*.log
+error_log
+
+# Dependencies
+node_modules/

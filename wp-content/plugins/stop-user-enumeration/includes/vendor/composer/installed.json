@@ -1,0 +1,56 @@
+{
+    "packages": [
+        {
+            "name": "alanef/free_plugin_lib",
+            "version": "1.3.3",
+            "version_normalized": "1.3.3.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/alanef/free_plugin_lib.git",
+                "reference": "4f3405264e05d8788037be2ffbd5791ea12d7f7e"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/alanef/free_plugin_lib/zipball/4f3405264e05d8788037be2ffbd5791ea12d7f7e",
+                "reference": "4f3405264e05d8788037be2ffbd5791ea12d7f7e",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=7.4"
+            },
+            "require-dev": {
+                "codedungeon/phpunit-result-printer": "^0.32",
+                "phpunit/phpunit": "^9.0",
+                "wp-phpunit/wp-phpunit": "^6.7",
+                "yoast/wp-test-utils": "^1.2"
+            },
+            "time": "2026-10-23T07:28:48+00:00",
+            "published-time": "2026-10-23T07:28:52+00:00",
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "Fullworks_Free_Plugin_Lib\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "alan",
+                    "email": "alan@fullworks.net"
+                }
+            ],
+            "description": "Library to add to free plugins, in compliance with wp.org",
+            "support": {
+                "issues": "https://github.com/alanef/free_plugin_lib/issues",
+                "source": "https://github.com/alanef/free_plugin_lib/tree/v1.3.3"
+            },
+            "install-path": "../alanef/free_plugin_lib"
+        }
+    ],
+    "dev": false,
+    "dev-package-names": []
+}

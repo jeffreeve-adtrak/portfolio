@@ -1,0 +1,111 @@
+@import 'imports/variables';
+@import 'imports/globals';
+@import 'imports/mixins';
+
+//###########################################################################
+// Hamburger
+//###########################################################################
+
+  
+.hamburger {
+    position: fixed;
+    right: 20px;
+    top: 20px;
+    z-index: 10;;
+    background: none;
+    color: inherit;
+    border: none;
+    padding: 0;
+    font: inherit;
+    cursor: pointer;
+    outline: inherit;
+    // height: 100%;
+    appearance: none;
+    -webkit-appearance: none;
+
+    @include bp(sm){
+        display: none;
+    }
+  
+    span {
+      display: block;
+    }
+  
+    &:focus, &:active, &:hover {
+      outline: none !important;
+      border: none !important;
+      appearance: none;
+      -webkit-appearance: none;
+    }
+  
+    ::-moz-focus-inner {
+      border: 0;
+      padding: 0;
+    }
+  }
+  
+  .hamburger__icon {
+    flex: 0 1 auto;
+    width: 30px;
+    height: 25px;
+    position: relative;
+  
+    &:focus, &:hover, &:active{
+      outline: none;
+    }
+  
+    &:before, &:after, &--middle-anti-clock, &--middle-clock {
+      position: absolute;
+      left: 0;
+      width: 30px;
+      height: 5px;
+  
+      // background-color has delay on menu exit - to transition just as menu slides off screen.
+      //
+      transition: transform 0.3s ease-out, background-color 0.3s ease-in-out 0.3s;
+      background-color: #ffffff;
+  
+      .is--light-mode & {
+        transition: transform 0.3s ease-out, background-color 0.3s ease-in-out 0s;
+        background-color: #ffffff !important;
+      }
+    }
+  
+    &:before, &:after {
+      content: "";
+  
+      .is--open & {
+        transform: scalex(0);
+      }
+    }
+  
+    &:before {
+      content: "";
+      top: 0;
+      transform-origin: 100% 50%;
+    }
+  
+    &:after {
+      content: "";
+      bottom: 0;
+      transform-origin: 0% 50%;
+      width: 100%;
+    }
+  
+    &--middle-anti-clock, &--middle-clock {
+      top: 10px;
+      transform-origin: 50% 50%;
+    }
+  
+    &--middle-anti-clock {
+      .is--open & {
+        transform: rotate(-45deg) scaleX(1.25) translateX(0px);
+      }
+    }
+  
+    &--middle-clock {
+      .is--open & {
+        transform: rotate(45deg) scaleX(1.25) translateX(0px);
+      }
+    }
+  }

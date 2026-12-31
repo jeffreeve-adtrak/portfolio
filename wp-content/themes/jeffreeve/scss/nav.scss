@@ -1,0 +1,141 @@
+@import 'imports/variables';
+@import 'imports/globals';
+@import 'imports/mixins';
+
+//###########################################################################
+// Nav
+//###########################################################################
+
+.nav{
+  position: fixed;
+  right: 0;   
+  top: 0;
+  width: auto;
+  z-index: 1;
+  list-style: none;
+  display: flex;
+  flex-direction: row;
+  text-align: right;
+
+  @include bp(xs){
+    position: fixed;
+    width: 100%;
+    // flex-direction: column;
+    align-items: center;
+    background-color: $grey;
+    padding-top: 1em;
+    padding-bottom: 1em;
+    visibility: hidden;
+    opacity: 0;
+    transition: visibility 0s linear 300ms, opacity 300ms;
+    z-index: 0;
+
+    .is--open &{
+        visibility: visible;
+        opacity: 1;
+        transition: visibility 0s linear 0s, opacity 300ms;
+        z-index: 1;
+    }
+  }
+
+  &__outer{
+    display: inline-block;
+    background-color: $blue;
+    @include bp(xs){
+      display: flex;
+      flex-direction: column;
+      background-color: $grey;
+      align-items: center;
+      width: 100%;
+    }
+  }
+
+  &__link {
+      position: relative;
+      display: inline-block;
+      margin: 15px 25px;
+      outline: none;
+      color: #fff;
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-weight: 400;
+      text-shadow: 0 0 1px rgba(255,255,255,0.3);
+      @include bp(xs){
+        margin: 5px 25px;
+      }
+  }
+
+  &__link:hover,
+  &__link:focus {
+      outline: none;
+      color: white;
+  }
+
+  &__link {
+      line-height: 44px;
+      perspective: 1000px;
+  }
+
+  &__link span {
+      position: relative;
+      display: inline-block;
+      padding: 0 14px;
+      font-size: 16px;
+      background-color: $blue;
+      text-transform: capitalize;
+      transition: transform 0.25s;
+      transform-origin: 50% 0;
+      transform-style: preserve-3d;
+
+      @include bp(xs){
+        background-color: $grey;
+        color: $blue;        
+    }
+  }
+  
+  &__link span::before {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: $blue;
+      content: attr(data-hover);
+      transition: background 0.3s;
+      transform: rotateX(-90deg);
+      transform-origin: 50% 0;
+      padding: 0 14px;
+
+      @include bp(xs){
+        background: $grey;
+        color: $white;
+      }
+  }
+  
+  &__link:hover span,
+  &__link:focus span {
+      transform: rotateX(90deg) translateY(-22px);
+  }
+  
+  &__link:hover span::before,
+  &__link:focus span::before {
+      background: $blue;
+      
+      @include bp(xs){
+        background: $grey;
+      }
+  }
+}
+
+.midnightHeader.nav__alt {
+  .nav__outer{
+    background-color: $white;
+  }
+  span{
+    background-color: $white;
+  }
+  .nav__link span::before{
+    background-color: $white;;
+  }
+}

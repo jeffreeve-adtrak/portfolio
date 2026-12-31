@@ -1,0 +1,35 @@
+/*!
+ * Midnight.js 1.1.1
+ * jQuery plugin to switch between multiple fixed header designs on the fly, so it looks in line with the content below it.
+ * http://aerolab.github.io/midnight.js/
+ *
+ * Copyright (c) 2014 Aerolab <info@aerolab.co>
+ *
+ * Released under the MIT license
+ * http://aerolab.github.io/midnight.js/LICENSE.txt
+ */
+
+/*!
+ * Sizzle CSS Selector Engine v2.3.4
+ * https://sizzlejs.com/
+ *
+ * Copyright JS Foundation and other contributors
+ * Released under the MIT license
+ * https://js.foundation/
+ *
+ * Date: 2019-04-08
+ */
+
+/*!
+ * jQuery JavaScript Library v3.4.1
+ * https://jquery.com/
+ *
+ * Includes Sizzle.js
+ * https://sizzlejs.com/
+ *
+ * Copyright JS Foundation and other contributors
+ * Released under the MIT license
+ * https://jquery.org/license
+ *
+ * Date: 2019-05-01T21:04Z
+ */

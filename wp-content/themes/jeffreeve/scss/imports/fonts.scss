@@ -1,0 +1,16 @@
+//###########################################################################
+// Fonts
+//###########################################################################
+
+@font-face {
+    font-family: "Cutive Mono";
+    src: url("../../fonts/CutiveMono/CutiveMono-Regular.eot?");
+	src: url("../../fonts/CutiveMono/CutiveMono-Regular.eot?#iefix") format("embedded-opentype"),
+	url("../../fonts/CutiveMono/CutiveMono-Regular.woff") format("woff"),
+	url("../../fonts/CutiveMono/CutiveMono-Regular.woff2") format("woff2"),
+	url("../../fonts/CutiveMono/CutiveMono-Regular.ttf") 
+	format("truetype");
+    font-weight: 500;
+    font-style: normal;
+	font-display:swap
+}

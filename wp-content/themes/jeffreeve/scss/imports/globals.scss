@@ -1,0 +1,42 @@
+//###########################################################################
+// Globals
+//###########################################################################
+
+@import 'imports/variables';
+
+html{
+    background-color: $blue;
+}
+
+*{
+    font-size: 15px;
+    color: #222;
+    font-family: "Cutive Mono";
+}
+
+p, ul{
+    margin: 0;
+    padding: 0;
+}
+
+p{
+    margin-bottom: 1.5rem;;
+}
+
+ul{
+    list-style: none;
+}
+
+h2{
+    font-size: 30px;
+
+    &:after{
+        width: 30px;
+        height: 1px;
+        background: $grey;
+        content: " ";
+        display: block;
+        margin-top: 15px;
+        margin-bottom: 15px;
+    }
+}

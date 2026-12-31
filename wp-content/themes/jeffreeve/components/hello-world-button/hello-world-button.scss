@@ -1,0 +1,17 @@
+$font-size-reg: 20px;
+$green: green;
+$text-color: white;
+
+
+.hello-world-button{
+    font-size: $font-size-reg;
+    padding: 7px 15px;
+    background: $green;
+    color: $text-color;
+
+}
+
+.hello-world-text{
+    color: $green;
+    font-weight: bold;
+}
