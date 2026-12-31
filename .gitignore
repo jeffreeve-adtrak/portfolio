@@ -2,27 +2,48 @@
 .env
 .env.*
 !.env.example
+# Ignore the config
 wp-config.php
 
-# OS / editor
-.DS_Store
+# Ignore the uploads 'cause it's massive
+wp-content/uploads/*
+
+# ignore all files starting with . or ~
+.*
+~*
+# Don't ignore the gitignore or htaccess #
+!.gitignore
+!.htaccess
+!.env.ald
+
+# ignore OS generated files
+ehthumbs.db
 Thumbs.db
-*.swp
-.idea/
-.vscode/
 
-# WordPress runtime / generated
-wp-content/wflogs/
-wp-content/upgrade/
-wp-content/upgrade-temp-backup/
-wp-content/updraft/
-wp-content/cache/
-wp-content/backup-db/
-wp-content/backups/
-wp-content/imunify-security/
-wp-content/debug.log
+# ignore Editor files
+*.sublime-project
+*.sublime-workspace
+*.komodoproject
+
+# ignore log files and databases
 *.log
-error_log
+*.sql
+*.sqlite
 
-# Dependencies
-node_modules/
+# ignore compiled files
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.so
+
+# ignore packaged files
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
